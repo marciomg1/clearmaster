@@ -298,10 +298,10 @@ document.addEventListener('DOMContentLoaded', function () {
   // ============ CALCULADORA DE ORÇAMENTO ============
   const precos = {
     sofa: [
-      { label: 'Sofá 2 e 3 lugares', preco: 180 },
-      { label: 'Sofá 2 e 3 lugares com almofada solta', preco: 210 },
-      { label: 'Sofá retrátil até 2,30m (sem almofadas)', preco: 170 },
-      { label: 'Sofá retrátil até 2,80m (sem almofadas)', preco: 190 },
+      { label: 'Sofá 2 e 3 lugares', preco: 190 },
+      { label: 'Sofá 2 e 3 lugares com almofada solta', preco: 220 },
+      { label: 'Sofá retrátil até 2,30m (sem almofadas)', preco: 180 },
+      { label: 'Sofá retrátil até 2,80m (sem almofadas)', preco: 200 },
     ],
     colchao: [
       { label: 'Colchão Solteiro', preco: 110 },
