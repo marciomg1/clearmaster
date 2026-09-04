@@ -238,7 +238,7 @@ document.addEventListener('DOMContentLoaded', function () {
           `*Mensagem:* ${mensagem.value.trim()}`;
 
         const encoded = encodeURIComponent(msg);
-        window.open(`https://wa.me/5535992469549?text=${encoded}`, '_blank');
+        window.open(`https://wa.me/5535997583739?text=${encoded}`, '_blank');
 
         const successDiv = document.createElement('div');
         successDiv.style.cssText = 'background:rgba(37,211,102,0.1);border:1px solid rgba(37,211,102,0.3);color:#4ade80;padding:16px 20px;border-radius:10px;text-align:center;font-family:Syne,sans-serif;font-weight:600;margin-top:12px;';
@@ -377,7 +377,7 @@ document.addEventListener('DOMContentLoaded', function () {
           <p><strong style="color:var(--texto-branco)">Cidade não listada</strong><br><br>
           Para cidades fora da nossa área padrão, o valor do deslocamento é calculado individualmente. Fale conosco pelo WhatsApp!</p>
         </div>
-        <a href="https://wa.me/5535992469549?text=${encodeURIComponent(msgWpp0)}" target="_blank" class="btn btn-whatsapp">
+        <a href="https://wa.me/5535997583739?text=${encodeURIComponent(msgWpp0)}" target="_blank" class="btn btn-whatsapp">
           <i class="fab fa-whatsapp"></i> Consultar pelo WhatsApp
         </a>
       `;
@@ -395,7 +395,7 @@ document.addEventListener('DOMContentLoaded', function () {
           <p><strong style="color:var(--texto-branco)">Modelo não listado</strong><br><br>
           Para modelos fora do padrão, o orçamento é feito por foto. Envie uma foto do seu ${nomeServico1.toLowerCase()} pelo WhatsApp e passamos o valor rapidinho!</p>
         </div>
-        <a href="https://wa.me/5535992469549?text=${encodeURIComponent(msgWpp1)}" target="_blank" class="btn btn-whatsapp">
+        <a href="https://wa.me/5535997583739?text=${encodeURIComponent(msgWpp1)}" target="_blank" class="btn btn-whatsapp">
           <i class="fab fa-whatsapp"></i> Enviar foto pelo WhatsApp
         </a>
       `;
@@ -428,7 +428,7 @@ document.addEventListener('DOMContentLoaded', function () {
         : `<div class="calc-resultado-taxa" style="color:#4ade80;border-color:rgba(74,222,128,0.3);background:rgba(74,222,128,0.07)"><i class="fas fa-check"></i> Sem taxa de deslocamento</div>`
       }
       <p style="font-size:0.82rem;color:var(--texto-muted);margin:0 0 16px;">⚠️ Valor estimado. O preço final será confirmado pelo WhatsApp.</p>
-      <a href="https://wa.me/5535992469549?text=${encodeURIComponent(msgWpp)}" target="_blank" class="btn btn-whatsapp">
+      <a href="https://wa.me/5535997583739?text=${encodeURIComponent(msgWpp)}" target="_blank" class="btn btn-whatsapp">
         <i class="fab fa-whatsapp"></i> Confirmar pelo WhatsApp
       </a>
     `;
@@ -444,7 +444,7 @@ document.addEventListener('DOMContentLoaded', function () {
         <p><strong style="color:var(--texto-branco)">Impermeabilização precisa de avaliação por foto</strong><br><br>
         O valor varia conforme o tipo de tecido e tamanho do estofado. Envie uma foto pelo WhatsApp e te passamos o orçamento rapidinho!</p>
       </div>
-      <a href="https://wa.me/5535992469549?text=${encodeURIComponent(msgWpp)}" target="_blank" class="btn btn-whatsapp">
+      <a href="https://wa.me/5535997583739?text=${encodeURIComponent(msgWpp)}" target="_blank" class="btn btn-whatsapp">
         <i class="fab fa-whatsapp"></i> Enviar foto pelo WhatsApp
       </a>
     `;
@@ -677,7 +677,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   function cMontarBotaoWpp(data, hora, acrescimo) {
     const msg = cMontarMsgWpp(data, hora, acrescimo);
-    cWppUrl = `https://wa.me/5535992469549?text=${encodeURIComponent(msg)}`;
+    cWppUrl = `https://wa.me/5535997583739?text=${encodeURIComponent(msg)}`;
     document.getElementById('c-agenda-wpp').style.display = 'block';
   }
 
@@ -701,7 +701,7 @@ document.addEventListener('DOMContentLoaded', function () {
       else msg += `*Deslocamento:* Sem taxa\n`;
       msg += `*Cidade:* ${cCidade}\n\n⚠️ _O valor será confirmado após envio de foto do estofado._\n\nPoderia me indicar um horário disponível?`;
     }
-    window.open(`https://wa.me/5535992469549?text=${encodeURIComponent(msg)}`, '_blank');
+    window.open(`https://wa.me/5535997583739?text=${encodeURIComponent(msg)}`, '_blank');
   };
 
   window.animarValorPreco = function(id, target) {
@@ -732,7 +732,7 @@ document.addEventListener('DOMContentLoaded', function () {
           <p><strong style="color:var(--texto-branco)">Cidade não listada</strong><br><br>
           Para sua cidade o valor do deslocamento é calculado individualmente. Fale conosco!</p>
         </div>
-        <a href="https://wa.me/5535992469549?text=${encodeURIComponent(msgWpp)}" target="_blank" class="btn btn-whatsapp" style="width:100%;justify-content:center;">
+        <a href="https://wa.me/5535997583739?text=${encodeURIComponent(msgWpp)}" target="_blank" class="btn btn-whatsapp" style="width:100%;justify-content:center;">
           <i class="fab fa-whatsapp"></i> Consultar pelo WhatsApp
         </a>`;
       btnAgendar.style.display = 'none';
