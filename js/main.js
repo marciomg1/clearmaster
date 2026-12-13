@@ -298,16 +298,16 @@ document.addEventListener('DOMContentLoaded', function () {
   // ============ CALCULADORA DE ORÇAMENTO ============
   const precos = {
     sofa: [
-      { label: 'Sofá 2 e 3 lugares', preco: 190 },
-      { label: 'Sofá 2 e 3 lugares com almofada solta', preco: 220 },
-      { label: 'Sofá retrátil até 2,30m (sem almofadas)', preco: 180 },
-      { label: 'Sofá retrátil até 2,80m (sem almofadas)', preco: 200 },
+      { label: 'Sofá 2 e 3 lugares', preco: 210 },
+      { label: 'Sofá 2 e 3 lugares com almofada solta', preco: 240 },
+      { label: 'Sofá retrátil até 2,30m (sem almofadas)', preco: 200 },
+      { label: 'Sofá retrátil até 2,80m (sem almofadas)', preco: 220 },
     ],
     colchao: [
-      { label: 'Colchão Solteiro', preco: 110 },
-      { label: 'Colchão Casal', preco: 180 },
-      { label: 'Colchão Queen', preco: 195 },
-      { label: 'Colchão King', preco: 210 },
+      { label: 'Colchão Solteiro', preco: 120 },
+      { label: 'Colchão Casal', preco: 200 },
+      { label: 'Colchão Queen', preco: 220 },
+      { label: 'Colchão King', preco: 240 },
     ],
     impermeabilizacao: []
   };
